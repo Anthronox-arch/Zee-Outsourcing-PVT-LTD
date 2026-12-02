@@ -1,0 +1,15 @@
+pandas
+numpy
+scipy
+scikit-learn
+seaborn
+matplotlib
+statsmodels
+lightgbm
+optuna
+shap
+mlflow
+pandera>=0.24
+pyarrow
+joblib
+streamlit
